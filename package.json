@@ -1,0 +1,53 @@
+{
+  "name": "quantium-gas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "setup:websets": "node scripts/setup-websets.js",
+    "setup:webhook": "node scripts/setup-webhook.js",
+    "delete:websets": "node scripts/delete-websets.js",
+    "delete:webhook": "node scripts/delete-webhook.js",
+    "smee": "smee -u https://smee.io/A9aIVGurDbTiR2IQ -t http://localhost:3000/quantium-gas/api/webhook",
+    "db:push": "dotenv -e .env.local -- prisma db push",
+    "db:migrate": "dotenv -e .env.local -- prisma migrate dev",
+    "db:studio": "dotenv -e .env.local -- prisma studio",
+    "postinstall": "prisma generate"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.9.0",
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "@vercel/analytics": "^1.5.0",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "exa-js": "^1.8.8",
+    "lucide-react": "^0.515.0",
+    "next": "15.3.3",
+    "openai": "^5.3.0",
+    "outdent": "^0.8.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-syntax-highlighter": "^15.6.1",
+    "smartcrop": "^2.0.5",
+    "smartcrop-sharp": "^2.0.8",
+    "zod": "^3.25.64"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "dotenv": "^16.5.0",
+    "dotenv-cli": "^8.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.3",
+    "prisma": "^6.9.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

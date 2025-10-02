@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@theme {
+  --color-foreground: hsl(var(--foreground));
+  --color-background-start: rgb(var(--background-start-rgb));
+  --color-background-end: rgb(var(--background-end-rgb));
+
+  --color-brand-default: var(--brand-default);
+  --color-brand-fainter: var(--brand-fainter);
+  --color-brand-faint: var(--brand-faint);
+  --color-brand-subtle: var(--brand-subtle);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-darker: var(--brand-darker);
+
+  --color-secondary-accent: var(--secondary-accent);
+  --color-secondary-accent2x: var(--secondary-accent2x);
+  --color-secondary-dark: var(--secondary-dark);
+  --color-secondary-darker: var(--secondary-darker);
+  --color-secondary-darkest: var(--secondary-darkest);
+  --color-secondary-default: var(--secondary-default);
+  --color-secondary-faint: var(--secondary-faint);
+  --color-secondary-fainter: var(--secondary-fainter);
+
+  --color-gray-50: var(--gray-50);
+  --color-gray-100: var(--gray-100);
+  --color-gray-200: var(--gray-200);
+  --color-gray-300: var(--gray-300);
+  --color-gray-400: var(--gray-400);
+  --color-gray-500: var(--gray-500);
+  --color-gray-600: var(--gray-600);
+  --color-gray-700: var(--gray-700);
+  --color-gray-800: var(--gray-800);
+  --color-gray-900: var(--gray-900);
+  --color-gray-950: var(--gray-950);
+
+  --color-accent-yellow-light: var(--accent-yellow-light);
+  --color-accent-yellow-dark: var(--accent-yellow-dark);
+  --color-accent-skyblue-light: var(--accent-skyblue-light);
+  --color-accent-skyblue-dark: var(--accent-skyblue-dark);
+  --color-accent-green: var(--accent-green);
+  --color-accent-red: var(--accent-red);
+  --color-accent-darkgreen-dark: var(--accent-darkgreen-dark);
+  --color-accent-darkgreen-light: var(--accent-darkgreen-light);
+  --color-accent-purple-dark: var(--accent-purple-dark);
+  --color-accent-purple-light: var(--accent-purple-light);
+  --color-accent-pink-dark: var(--accent-pink-dark);
+  --color-accent-pink-light: var(--accent-pink-light);
+  --color-accent-maroon-dark: var(--accent-maroon-dark);
+  --color-accent-maroon-light: var(--accent-maroon-light);
+
+  --color-dark-accent-skyblue-dark: var(--dark-accent-skyblue-dark);
+  --color-dark-accent-skyblue-light: var(--dark-accent-skyblue-light);
+  --color-dark-accent-maroon-dark: var(--dark-accent-maroon-dark);
+  --color-dark-accent-maroon-light: var(--dark-accent-maroon-light);
+  --color-dark-accent-green-dark: var(--dark-accent-green-dark);
+  --color-dark-accent-green-light: var(--dark-accent-green-light);
+  --color-dark-accent-yellow-dark: var(--dark-accent-yellow-dark);
+  --color-dark-accent-yellow-light: var(--dark-accent-yellow-light);
+  --color-dark-accent-purple-dark: var(--dark-accent-purple-dark);
+  --color-dark-accent-purple-light: var(--dark-accent-purple-light);
+  --color-dark-accent-pink-dark: var(--dark-accent-pink-dark);
+  --color-dark-accent-pink-light: var(--dark-accent-pink-light);
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 31, 41, 55;
+  --background-end-rgb: 31, 41, 55;
+
+  --brand-default: #1e40af;
+  --brand-fainter: #374151;
+  --brand-faint: #4b5563;
+  --brand-subtle: #6b7280;
+  --brand-muted: #9ca3af;
+  --brand-dark: #1e3a8a;
+  --brand-darker: #172554;
+
+  --secondary-accent: #9ca3af;
+  --secondary-accent2x: #d1d5db;
+  --secondary-dark: #4b5563;
+  --secondary-darker: #374151;
+  --secondary-darkest: #1f2937;
+  --secondary-default: #1f2937;
+  --secondary-faint: #374151;
+  --secondary-fainter: #4b5563;
+
+  --gray-50: #f8fafc;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-300: #cbd5e1;
+  --gray-400: #94a3b8;
+  --gray-500: #64748b;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+  --gray-950: #020617;
+
+  --black: #000000;
+  --white: #ffffff;
+
+  --accent-yellow-light: #fef3c7;
+  --accent-yellow-dark: #92400e;
+  --accent-skyblue-light: #dbeafe;
+  --accent-skyblue-dark: #1e40af;
+  --accent-green: #50b40a;
+  --accent-red: #d32f2f;
+  --accent-darkgreen-dark: #065f46;
+  --accent-darkgreen-light: #d1fae5;
+  --accent-purple-dark: #5b21b6;
+  --accent-purple-light: #ede9fe;
+  --accent-pink-dark: #9d174d;
+  --accent-pink-light: #fce7f3;
+  --accent-maroon-dark: #991b1b;
+  --accent-maroon-light: #fee2e2;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom, transparent, rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+:root {
+  --background: var(--secondary-default);
+  --accent: var(--brand-default);
+  --accent-background: var(--brand-default);
+}
+
+:root {
+  --border-default: var(--gray-700);
+  --border-radius-default: 2px;
+
+  --font-family-sans: 'Inter', sans-serif;
+  --font-family-serif: 'Inter', sans-serif;
+  --text-light-default: #f1f5f9;
+  --text-light-muted: #cbd5e1;
+  --text-light-subtle: #94a3b8;
+  --text-light-faint: #475569;
+  --text-light-link: #3b82f6;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-inter), sans-serif;
+}
+
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out;
+}

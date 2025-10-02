@@ -1,0 +1,94 @@
+{
+  "id": "webset_01k6k1dcakm1mf6526rytnz5v1",
+  "title": null,
+  "object": "webset",
+  "status": "running",
+  "imports": [],
+  "streams": [],
+  "metadata": { "app": "quantum-gas", "name": "Australia Gas & Oil News" },
+  "monitors": [],
+  "searches": [
+    {
+      "id": "wsearch_01k6k1dcqyt2mee78dt0y1n6ga",
+      "count": 50,
+      "query": "news article about gas or oil industry",
+      "scope": [],
+      "entity": { "type": "article" },
+      "object": "webset_search",
+      "recall": null,
+      "status": "running",
+      "exclude": [],
+      "behavior": "override",
+      "criteria": [
+        {
+          "description": "article is about gas or oil industry developments, projects, or news in Australia",
+          "successRate": 0
+        },
+        { "description": "article is from the last 30 days", "successRate": 0 }
+      ],
+      "metadata": {},
+      "progress": {
+        "found": 0,
+        "analyzed": 0,
+        "timeLeft": null,
+        "completion": 0
+      },
+      "websetId": "webset_01k6k1dcakm1mf6526rytnz5v1",
+      "createdAt": "2025-10-02T18:02:09.534Z",
+      "updatedAt": "2025-10-02T18:02:10.051Z",
+      "canceledAt": null,
+      "canceledReason": null
+    }
+  ],
+  "createdAt": "2025-10-02T18:02:09.107Z",
+  "updatedAt": "2025-10-02T18:02:10.051Z",
+  "externalId": null,
+  "enrichments": [
+    {
+      "id": "wenrich_cmg9q2xa700dklw01y5x8pllw",
+      "title": null,
+      "format": "text",
+      "object": "webset_enrichment",
+      "status": "pending",
+      "options": null,
+      "metadata": {},
+      "websetId": "webset_01k6k1dcakm1mf6526rytnz5v1",
+      "createdAt": "2025-10-02T18:02:09.535Z",
+      "updatedAt": "2025-10-02T18:02:09.535Z",
+      "description": "One sentence summary of the article",
+      "instructions": null
+    },
+    {
+      "id": "wenrich_cmg9q2xa700dllw0197nhbjcq",
+      "title": null,
+      "format": "text",
+      "object": "webset_enrichment",
+      "status": "pending",
+      "options": null,
+      "metadata": {},
+      "websetId": "webset_01k6k1dcakm1mf6526rytnz5v1",
+      "createdAt": "2025-10-02T18:02:09.535Z",
+      "updatedAt": "2025-10-02T18:02:09.535Z",
+      "description": "Key companies mentioned in the article",
+      "instructions": null
+    },
+    {
+      "id": "wenrich_cmg9q2xa700dmlw01k2cymh2d",
+      "title": null,
+      "format": "options",
+      "object": "webset_enrichment",
+      "status": "pending",
+      "options": [
+        { "label": "positive" },
+        { "label": "negative" },
+        { "label": "neutral" }
+      ],
+      "metadata": {},
+      "websetId": "webset_01k6k1dcakm1mf6526rytnz5v1",
+      "createdAt": "2025-10-02T18:02:09.535Z",
+      "updatedAt": "2025-10-02T18:02:09.535Z",
+      "description": "Sentiment of the article (positive, negative, or neutral)",
+      "instructions": null
+    }
+  ]
+}

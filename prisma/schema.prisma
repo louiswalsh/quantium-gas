@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider = "postgresql"
+  extensions = [vector]
+  url      = env("DATABASE_URL")
+}
+
+model Webset {
+  id        String       @id @default(cuid())
+  websetId  String       @unique
+  name      String
+  data      Json?
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+  items     WebsetItem[]
+}
+
+model WebsetItem {
+  id          String    @id @default(cuid())
+  itemId      String    @unique
+  websetId    String
+  url         String    @unique
+  title       String?
+  description String?
+  content     String?
+  author      String?
+  publishedAt DateTime?
+  enrichments Json?
+  evaluations Json?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  imageUrl    String?
+  faviconUrl  String?
+  webset      Webset    @relation(fields: [websetId], references: [websetId])
+  embedding Unsupported("vector(1536)")?
+}
